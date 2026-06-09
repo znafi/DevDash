@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CodeTracker.Api/CodeTracker.Api.csproj" />
+    <Project Path="src/CodeTracker.Application/CodeTracker.Application.csproj" />
+    <Project Path="src/CodeTracker.Domain/CodeTracker.Domain.csproj" />
+    <Project Path="src/CodeTracker.Infrastructure/CodeTracker.Infrastructure.csproj" />
+  </Folder>
+</Solution>
